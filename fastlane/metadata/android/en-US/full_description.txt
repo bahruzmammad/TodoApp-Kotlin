@@ -1,0 +1,9 @@
+InkNote is a clean, distraction-free workspace for Markdown notes and daily tasks on Android.
+
+Key Features:
+• Color-Coded Markdown Notebooks: Write with headings, bold, italic, checklists, and inline code, then switch smoothly between Edit and Read preview modes.
+• Simple Daily Tasks: Add todos with priority levels, due-date chips, and instant search and tag filtering.
+• Centered Quick-Create Flow: Jump from Home or Profile straight into a new Markdown note or task with one tap.
+• Local-First Privacy: Works 100% offline with private on-device storage and disabled unencrypted backups—no forced accounts.
+• Optional Google Sign-In Sync: Connect your Google account via Android Credential Manager to securely back up and sync notes over HTTPS.
+• Adaptive Light & Dark Themes: Designed for crisp paper-like readability in daylight and comfortable contrast at night.

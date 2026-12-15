@@ -1,0 +1,5 @@
+Initial production release of InkNote:
+- Color-coded Markdown notes with Edit and Read preview modes
+- Task checklist with priority and due-date filters
+- Local-first private storage with optional Google Sign-In cloud sync
+- Adaptive Light and Dark themes

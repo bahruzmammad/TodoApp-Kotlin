@@ -1,0 +1,1 @@
+Fast, local-first Markdown notebooks and tasks with optional Google cloud sync.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp white notebook sheet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,27 C34,24.8 35.8,23 38,23 L62,23 L74,35 L74,81 C74,83.2 72.2,85 70,85 L38,85 C35.8,85 34,83.2 34,81 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#CFE1FF"
+        android:pathData="M62,23 L62,32 C62,33.7 63.3,35 65,35 L74,35 Z" />
+    <!-- Notebook ruled lines -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,46 L66,46 M42,55 L66,55 M42,64 L57,64"
+        android:strokeWidth="3.2"
+        android:strokeColor="#2B7CF6"
+        android:strokeLineCap="round" />
+    <!-- Stylus / pen accent badge -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M63,70 L76,57 L81,62 L68,75 L61,77 Z" />
+</vector>
